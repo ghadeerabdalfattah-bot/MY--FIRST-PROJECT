@@ -3,14 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+    <title>LUMI | Your Daily Inspiration</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <h1>Welcome to My Website!</h1>
-    <p>This is my first website using HTML.</p>
-    <button onclick="showMessage()">Click Me</button>
-<script src="script.js"></script>
+    <header>
+        <h2 class="logo">LUMI.</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#inspiration">Inspiration</a>
+            <a href="#goals">My Goals</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <p class="subtitle">A LITTLE SPACE FOR YOU</p>
+            <h1>Make Today<br>Beautiful.</h1>
+            <p class="description">
+                A fresh start, a clear mind, and beautiful goals.
+            </p>
+            <a class="main-button" href="#inspiration">
+                Explore More
+            </a>
+        </section>
+
+        <section id="inspiration" class="inspiration">
+            <p class="subtitle">DAILY INSPIRATION</p>
+            <h2 id="quote">Believe in your own journey.</h2>
+            <button onclick="newQuote()">New Quote</button>
+        </section>
+
+        <section id="goals" class="goals">
+            <p class="subtitle">YOUR NEXT STEP</p>
+            <h2>Dream. Plan. Achieve.</h2>
+            <p>Small steps create beautiful results.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 LUMI. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
