@@ -47,3 +47,6 @@ function addTask() {
 
     input.value = "";
 }
+function saveTasks() {
+    localStorage.setItem("myTasks", document.getElementById("taskList").innerHTML);
+}
