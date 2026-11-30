@@ -84,6 +84,44 @@ nav a {
     margin-bottom: 25px;
     font-size: 28px;
 }
+.task-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px auto;
+    flex-wrap: wrap;
+}
+
+.task-box input {
+    padding: 13px 18px;
+    border: 1px solid #d8c8b7;
+    border-radius: 25px;
+    background: #f8f4ed;
+    outline: none;
+    min-width: 220px;
+}
+
+#taskList {
+    list-style: none;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+#taskList li {
+    background: #f8f4ed;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
 
 button {
     background: #8b7055;
