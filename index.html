@@ -35,12 +35,23 @@
             <h2 id="quote">Believe in your own journey.</h2>
             <button onclick="newQuote()">New Quote</button>
         </section>
+<section id="goals" class="goals">
+    <p class="subtitle">YOUR NEXT STEP</p>
+    <h2>My Daily Tasks</h2>
 
-        <section id="goals" class="goals">
-            <p class="subtitle">YOUR NEXT STEP</p>
-            <h2>Dream. Plan. Achieve.</h2>
-            <p>Small steps create beautiful results.</p>
-        </section>
+    <div class="task-box">
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Write your task..."
+        >
+
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <ul id="taskList"></ul>
+</section>
+        
     </main>
 
     <footer>
