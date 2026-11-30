@@ -50,3 +50,12 @@ function addTask() {
 function saveTasks() {
     localStorage.setItem("myTasks", document.getElementById("taskList").innerHTML);
 }
+function loadTasks() {
+    const savedTasks = localStorage.getItem("myTasks");
+
+    if (savedTasks) {
+        document.getElementById("taskList").innerHTML = savedTasks;
+    }
+}
+
+window.onload = loadTasks;
