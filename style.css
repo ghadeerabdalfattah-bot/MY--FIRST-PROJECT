@@ -1,16 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #f5eee6;
+    background: #f8f4ed;
+    color: #493b30;
     font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #fffdf9;
+}
+
+.logo {
+    font-size: 30px;
+    letter-spacing: 4px;
+    color: #8b7055;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #493b30;
+    font-size: 14px;
+}
+
+.hero {
     text-align: center;
-    padding: 80px 20px;
+    padding: 120px 20px;
+    min-height: 480px;
 }
 
-h1 {
-    color: #8b6b4a;
-    font-size: 40px;
+.subtitle {
+    color: #a68a6b;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 25px;
 }
 
-p {
-    color: #555;
-    font-size: 20px;
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #8b7b6d;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #8b7055;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.inspiration, .goals {
+    text-align: center;
+    padding: 75px 20px;
+    background: #fffdf9;
+    margin: 25px 8%;
+    border-radius: 18px;
+}
+
+.inspiration h2, .goals h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+button {
+    background: #8b7055;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #8b7b6d;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
 }
