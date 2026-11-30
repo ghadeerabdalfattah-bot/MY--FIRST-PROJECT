@@ -13,3 +13,37 @@ function newQuote() {
     document.getElementById("quote").textContent =
         quotes[randomIndex];
 }
+function addTask() {
+    const input = document.getElementById("taskInput");
+    const taskText = input.value.trim();
+
+    if (taskText === "") {
+        alert("Please write a task first!");
+        return;
+    }
+
+    const li = document.createElement("li");
+    li.textContent = taskText;
+
+    li.style.cursor = "pointer";
+    li.style.margin = "15px";
+    li.style.padding = "10px";
+
+    li.onclick = function() {
+        li.classList.toggle("completed");
+    };
+
+    const deleteButton = document.createElement("button");
+    deleteButton.textContent = "Delete";
+
+    deleteButton.onclick = function(event) {
+        event.stopPropagation();
+        li.remove();
+    };
+
+    li.appendChild(deleteButton);
+
+    document.getElementById("taskList").appendChild(li);
+
+    input.value = "";
+}
